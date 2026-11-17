@@ -1,19 +1,19 @@
 {
  "date": "2026-11-17",
- "swept": 524,
+ "swept": 566,
  "dropped": {
   ".NET": 1,
-  "AAA studio (C++)": 9,
+  "AAA studio (C++)": 12,
   "Angular": 20,
-  "C++": 3,
+  "C++": 4,
   "Unity": 2,
   "Vue": 2,
   "YC, not open to Poland": 149,
-  "below the line": 206,
-  "mobile native": 7,
-  "not an engineering role": 15,
+  "below the line": 234,
+  "mobile native": 8,
+  "not an engineering role": 20,
   "off-role": 2,
-  "too junior": 16
+  "too junior": 19
  },
  "jobs": [
   {
@@ -53,7 +53,7 @@
    "posted": "2026-10-21",
    "url": "https://pl.linkedin.com/jobs/view/senior-gameplay-programmer-at-naphora-games-group-4491259075",
    "score": 10,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -73,7 +73,7 @@
    "posted": "2026-10-20",
    "url": "https://pl.linkedin.com/jobs/view/expert-gameplay-programmer-unannounced-project-at-game-companies-4489305191",
    "score": 9,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -163,7 +163,7 @@
    "posted": "2026-10-30",
    "url": "https://de.linkedin.com/jobs/view/senior-software-engineer-node-js-typescript-x-f-m-at-doctolib-4485336738",
    "score": 8,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -173,7 +173,7 @@
    "posted": "2026-11-05",
    "url": "https://ro.linkedin.com/jobs/view/front-end-software-engineer-react-typescript-at-software-mind-4488011774",
    "score": 8,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -203,7 +203,7 @@
    "posted": "2026-11-06",
    "url": "https://de.linkedin.com/jobs/view/senior-software-engineer-typescript-next-js-node-js-m-f-x-at-atolls-4488170356",
    "score": 8,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -213,7 +213,7 @@
    "posted": "2026-11-12",
    "url": "https://pl.linkedin.com/jobs/view/senior-frontend-software-engineer-react-at-luxoft-4490306526",
    "score": 8,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -223,7 +223,7 @@
    "posted": "2026-11-16",
    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-front-end-senior-reactjs-typescript-h-f-at-triskell-consulting-4490963145",
    "score": 8,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -233,7 +233,7 @@
    "posted": "2026-11-16",
    "url": "https://es.linkedin.com/jobs/view/staff-frontend-engineer-sports-at-leovegas-group-4490943496",
    "score": 8,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -263,7 +263,7 @@
    "posted": "2026-10-23",
    "url": "https://pl.linkedin.com/jobs/view/senior-full-stack-engineer-at-game-companies-4490180236",
    "score": 7,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -283,7 +283,7 @@
    "posted": "2026-10-28",
    "url": "https://pl.linkedin.com/jobs/view/senior-frontend-engineer-fintech-engineering-m-f-n-at-inpost-4484452848",
    "score": 7,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -293,7 +293,7 @@
    "posted": "2026-10-28",
    "url": "https://pl.linkedin.com/jobs/view/staff-frontend-engineer-consumer-alliance-at-hellofresh-4484706838",
    "score": 7,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -333,7 +333,7 @@
    "posted": "2026-11-04",
    "url": "https://pl.linkedin.com/jobs/view/senior-frontend-engineer-at-rubyplay-4491145120",
    "score": 7,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -413,7 +413,7 @@
    "posted": "2026-11-13",
    "url": "https://pl.linkedin.com/jobs/view/senior-fullstack-developer-node-react-aws-at-itds-4488940566",
    "score": 7,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -423,7 +423,7 @@
    "posted": "2026-11-17",
    "url": "https://pl.linkedin.com/jobs/view/senior-node-js-developer-f-m-x-at-sii-poland-4491132799",
    "score": 7,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -463,7 +463,7 @@
    "posted": "2026-11-04",
    "url": "https://pl.linkedin.com/jobs/view/staff-frontend-engineer-at-trading-212-4468925187",
    "score": 6,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -473,7 +473,7 @@
    "posted": "2026-11-04",
    "url": "https://pl.linkedin.com/jobs/view/senior-frontend-developer-at-technipfmc-4487244354",
    "score": 6,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -523,7 +523,7 @@
    "posted": "2026-11-10",
    "url": "https://pl.linkedin.com/jobs/view/senior-software-engineer-front-end-poland-at-onerail-4488609075",
    "score": 6,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -533,7 +533,7 @@
    "posted": "2026-11-11",
    "url": "https://pl.linkedin.com/jobs/view/senior-frontend-developer-at-jobgether-4488663640",
    "score": 6,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -553,7 +553,7 @@
    "posted": "2026-11-11",
    "url": "https://de.linkedin.com/jobs/view/ux-engineer-frontend-entwickler-r-shiny-typescript-w-m-d-at-parcit-gmbh-4489927906",
    "score": 6,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -583,7 +583,7 @@
    "posted": "2026-11-12",
    "url": "https://pl.linkedin.com/jobs/view/senior-frontend-software-engineer-at-luxoft-poland-4490304633",
    "score": 6,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -603,7 +603,7 @@
    "posted": "2026-11-14",
    "url": "https://pl.linkedin.com/jobs/view/senior-frontend-aem-developer-f-m-x-at-sii-poland-4489329400",
    "score": 6,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -623,7 +623,7 @@
    "posted": "2026-11-16",
    "url": "https://pl.linkedin.com/jobs/view/senior-frontend-engineer-at-opera-4490929850",
    "score": 6,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -633,7 +633,7 @@
    "posted": "2025-12-22",
    "url": "https://www.ycombinator.com/companies/deed/jobs/w6AUXdO-senior-full-stack-engineer",
    "score": 5,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -693,7 +693,7 @@
    "posted": "2026-10-22",
    "url": "https://es.linkedin.com/jobs/view/senior-playable-ads-programmer-at-naphora-games-group-4490287750",
    "score": 5,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -723,7 +723,7 @@
    "posted": "2026-10-23",
    "url": "https://at.linkedin.com/jobs/view/senior-software-engineer-m-f-d-at-sportradar-4490188910",
    "score": 5,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -833,7 +833,7 @@
    "posted": "2026-11-05",
    "url": "https://pl.linkedin.com/jobs/view/back-end-developer-at-aristocrat-4486554992",
    "score": 5,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -903,7 +903,7 @@
    "posted": "2026-11-12",
    "url": "https://pl.linkedin.com/jobs/view/senior-frontend-software-engineer-at-luxoft-poland-4490350527",
    "score": 5,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -913,7 +913,7 @@
    "posted": "2026-11-13",
    "url": "https://lt.linkedin.com/jobs/view/senior-frontend-developer-at-coingate-4490720208",
    "score": 5,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -923,7 +923,7 @@
    "posted": "2026-11-16",
    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-front-end-react-h-f-at-kicklox-4491297198",
    "score": 5,
-   "new": true,
+   "new": false,
    "firstSeen": "2026-11-17"
   },
   {
@@ -933,6 +933,16 @@
    "posted": "2026-11-16",
    "url": "https://sk.linkedin.com/jobs/view/staff-senior-backend-engineer-node-js-%2B-typescript-at-develguru-4490908238",
    "score": 5,
+   "new": false,
+   "firstSeen": "2026-11-17"
+  },
+  {
+   "title": "Software Engineer I - (streaming technologies)",
+   "company": "Alarm.com",
+   "loc": "Cracow, Małopolskie, Poland",
+   "posted": "2026-11-15",
+   "url": "https://pl.linkedin.com/jobs/view/software-engineer-i-streaming-technologies-at-alarm-com-4473434951",
+   "score": 1,
    "new": true,
    "firstSeen": "2026-11-17"
   }
