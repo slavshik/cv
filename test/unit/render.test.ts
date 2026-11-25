@@ -26,7 +26,7 @@ const withoutPictures = (r: Resume): Resume => {
 describe('renderResume', () => {
 	it('puts the name and the headline in the head', () => {
 		expect(html).toContain('<h1>Alexander Slavschik</h1>');
-		expect(html).toContain('Senior Frontend Engineer');
+		expect(html).toContain(`<p class="label">${resume.basics.label}</p>`);
 	});
 
 	it('shows the open-to-work line only while the flag is set', () => {
@@ -40,10 +40,10 @@ describe('renderResume', () => {
 	   than deriving it again, so this assertion is what keeps the download
 	   button from 404ing. */
 	it('links the download button at the file the build writes', () => {
-		expect(pdfFileName(resume)).toBe('Alexander-Slavschik-Senior-Frontend-CV.pdf');
+		expect(pdfFileName(resume)).toBe('Alexander-Slavschik-Senior-Full-Stack-CV.pdf');
 		expect(html).toContain(
-			'href="Alexander-Slavschik-Senior-Frontend-CV.pdf" ' +
-				'download="Alexander-Slavschik-Senior-Frontend-CV.pdf"',
+			'href="Alexander-Slavschik-Senior-Full-Stack-CV.pdf" ' +
+				'download="Alexander-Slavschik-Senior-Full-Stack-CV.pdf"',
 		);
 	});
 
@@ -62,8 +62,8 @@ describe('renderResume', () => {
 	it('stamps the download link when given a version', () => {
 		const stamped = renderResume(resume, { pdfVersion: 'a1b2c3d4' });
 		expect(stamped).toContain(
-			'href="Alexander-Slavschik-Senior-Frontend-CV.pdf?v=a1b2c3d4" ' +
-				'download="Alexander-Slavschik-Senior-Frontend-CV.pdf"',
+			'href="Alexander-Slavschik-Senior-Full-Stack-CV.pdf?v=a1b2c3d4" ' +
+				'download="Alexander-Slavschik-Senior-Full-Stack-CV.pdf"',
 		);
 	});
 

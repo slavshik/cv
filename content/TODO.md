@@ -8,6 +8,16 @@ gap: a gap is left as a gap.
 
 ## For Alexander to decide
 
+- **Python has no commercial source (2026-11-25).** This branch tailors the CV
+  to Luxoft's Senior Full Stack (Python + TypeScript) posting, whose mandatory
+  line is "strong Python with OOP". The only written source for Python is the
+  summary paragraph removed on 2026-09-15 — "Go and Python rather than
+  TypeScript", about personal agent infrastructure — and that is all the
+  tailored summary says ("in my own projects, in Go and Python"). Where Python
+  was used, for how long and for what, only Alexander can say; until he does,
+  no line claims more. The "Full-Stack" headline rests on the Diesel Puppet
+  NestJS/Firebase backend.
+
 - **AI positioning, as it stands after 2026-09-15.** Agentic workflows are
   mainly personal, with use at Evolution: routine Jira, wiki and GitLab
   automation through Alexander's own skills, using Claude, Codex, DeepSeek and
