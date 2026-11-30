@@ -6,6 +6,9 @@ import { pdfFileName, renderJsonLd, renderResume } from '../../src/render.ts';
 const resume = parseResume(JSON.parse(readFileSync('content/resume.json', 'utf8')));
 const html = renderResume(resume);
 
+/** The CV with a fixed role, for the tests that pin the PDF's filename. */
+const sentAs: Resume = { ...resume, meta: { ...resume.meta, pdfRole: 'Senior Frontend' } };
+
 /* `exactOptionalPropertyTypes` is on, so an optional field has to be taken off
    the object rather than set to undefined. */
 const withoutImage = (r: Resume): Resume => {
@@ -38,13 +41,16 @@ describe('renderResume', () => {
 	/* The name on the CV, the role it is being sent out for, and what the
 	   document is. scripts/pdf.mjs reads the filename off this attribute rather
 	   than deriving it again, so this assertion is what keeps the download
-	   button from 404ing. */
+	   button from 404ing. The role is pinned here rather than read from the
+	   data: it changes with every posting the CV is tailored to, and the
+	   format is what is under test. */
 	it('links the download button at the file the build writes', () => {
-		expect(pdfFileName(resume)).toBe('Alexander-Slavschik-Senior-Full-Stack-CV.pdf');
-		expect(html).toContain(
-			'href="Alexander-Slavschik-Senior-Full-Stack-CV.pdf" ' +
-				'download="Alexander-Slavschik-Senior-Full-Stack-CV.pdf"',
+		expect(pdfFileName(sentAs)).toBe('Alexander-Slavschik-Senior-Frontend-CV.pdf');
+		expect(renderResume(sentAs)).toContain(
+			'href="Alexander-Slavschik-Senior-Frontend-CV.pdf" ' +
+				'download="Alexander-Slavschik-Senior-Frontend-CV.pdf"',
 		);
+		expect(html).toContain(`download="${pdfFileName(resume)}"`);
 	});
 
 	/* meta.pdfRole is an extension to the schema and therefore optional. A file
@@ -60,10 +66,10 @@ describe('renderResume', () => {
 	   download attribute is deliberately not stamped: it names the file, not
 	   the request. */
 	it('stamps the download link when given a version', () => {
-		const stamped = renderResume(resume, { pdfVersion: 'a1b2c3d4' });
+		const stamped = renderResume(sentAs, { pdfVersion: 'a1b2c3d4' });
 		expect(stamped).toContain(
-			'href="Alexander-Slavschik-Senior-Full-Stack-CV.pdf?v=a1b2c3d4" ' +
-				'download="Alexander-Slavschik-Senior-Full-Stack-CV.pdf"',
+			'href="Alexander-Slavschik-Senior-Frontend-CV.pdf?v=a1b2c3d4" ' +
+				'download="Alexander-Slavschik-Senior-Frontend-CV.pdf"',
 		);
 	});
 

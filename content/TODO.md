@@ -17,6 +17,12 @@ gap: a gap is left as a gap.
   was used, for how long and for what, only Alexander can say; until he does,
   no line claims more. The "Full-Stack" headline rests on the Diesel Puppet
   NestJS/Firebase backend.
+- **The Evolution agent skills have no measure (2026-11-30).** The branch now
+  tailors to Bolt's Forward Deployed Engineer posting, where the work is
+  "measured on a number they care about", and the skills are the lead line.
+  What is missing is the Y: which tasks they took over, who else used them,
+  and what that saved. Only Alexander can say; the line stays a duty until he
+  does. The Luxoft version of this branch is commit `75d6eeb`.
 
 - **AI positioning, as it stands after 2026-09-15.** Agentic workflows are
   mainly personal, with use at Evolution: routine Jira, wiki and GitLab
