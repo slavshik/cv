@@ -37,7 +37,7 @@ var aaaStudio = regexp.MustCompile(`(?i)cd projekt|techland|11 bit|bloober|peopl
 
 // alwaysFetch: the bullseye, regardless of score. The scorer under-weights
 // unusual spellings, and a dull title at an iGaming shop still earns a read.
-var alwaysFetch = regexp.MustCompile(`(?i)pixi|phaser|cocos|babylon|webgl|spine|html5|canvas|` +
+var alwaysFetch = regexp.MustCompile(`(?i)pixi|phaser|cocos|babylon|three\.?js|webgl|spine|html5|canvas|` +
 	`video player|\bhls\b|streaming`)
 
 func cmdShortlist(args []string) error {

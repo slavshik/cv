@@ -178,7 +178,7 @@ The command already drops these, and you should not add them back:
 And it force-includes these whatever the score, because the scorer
 under-weights unusual spellings:
 
-- Anything naming **Pixi, Phaser, Cocos, Babylon, WebGL, Spine, HTML5, Canvas** —
+- Anything naming **Pixi, Phaser, Cocos, Babylon, Three.js, WebGL, Spine, HTML5, Canvas** —
   the bullseye.
 - Anything mentioning **video player, HLS, streaming** — the Exadel work is the
   one place that history is an asset rather than filler.
