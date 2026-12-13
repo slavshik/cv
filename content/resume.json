@@ -3,10 +3,10 @@
 	"basics": {
 		"name": "Alexander Slavschik",
 		"alternateNames": ["Aliaksandr Slaushchyk", "slavshik"],
-		"label": "Senior Full-Stack Engineer · Agentic Workflows · TypeScript",
+		"label": "Senior Frontend Engineer · TypeScript · React",
 		"email": "slavshik@me.com",
 		"url": "https://slavshik.me",
-		"summary": "I have been building for the browser since 2007, most of it games. At Evolution I **wrote my own agent skills** on Claude, Codex, DeepSeek and Ollama to automate routine Jira, wiki and GitLab work, and took several real-money game clients from an empty repository to production, working with the backend, Unreal, hardware, studio and AI-recognition teams. At Diesel Puppet I **headed the web games department**: I reported to the owners, dealt with clients and publishers, and built what the studio shipped on — a shared engine, a multi-tenant NestJS/Firebase backend with auth and payments for 8+ titles, and the release pipeline that put one codebase on 7+ web platforms. I work primarily in TypeScript, in the browser and on Node.js, and in Go and Python in my own agent projects.",
+		"summary": "I have been building for the browser since 2007, most of it games. At Evolution I built **React/MobX clients** for real-money betting games over live video — WebSocket transport, responsive layouts for desktop, tablet and mobile, operator branding across multiple game skins — and led the test suite's move from Enzyme to React Testing Library. At Diesel Puppet I **headed the web games department** and built the shared TypeScript engine, backend and release pipeline that put one codebase on 7+ web platforms. Outside games, at Exadel, I built a video player for HQ, live and on-demand streaming, as part of the move off legacy Flash to HTML/JS. I work primarily in TypeScript, choosing frameworks and engines to suit each project.",
 		"image": "portrait.webp",
 		"location": {
 			"city": "Warsaw",
@@ -35,14 +35,14 @@
 			"endDate": "2026-05",
 			"summary": "**Took multiple game clients from empty repository to production** — real-money live casino and game-show titles for a global iGaming platform — and maintained a portfolio of live titles played by users worldwide.",
 			"highlights": [
-				"**Automated routine Jira, wiki and GitLab tasks** with skills I wrote myself, using Claude, Codex, DeepSeek and Ollama.",
-				"Worked across backend, Unreal, hardware, studio and AI-recognition teams, from a 3-person UI team.",
-				"Implemented regulatory and compliance features and operator-specific branding for multiple game skins.",
 				"**Built new game clients end-to-end** — project scaffolding, MobX stores, WebSocket transport and message handlers, betting grid, drag-and-drop chips, flying-chip animations, statistics and help screens.",
 				"Drove code quality and testing: **led migration** from Enzyme to React Testing Library, set up Jest/SWC, and maintained GitLab CI visual-regression (WDIO) coverage.",
-				"**Engineered complex interactive betting UX**: drag-and-drop chip placement with distance/scaling math, bet and table-limit validation, real-time bet statistics and winner lists.",
 				"Delivered responsive, multi-orientation layouts across desktop, tablet and mobile.",
-				"Integrated __Rive real-time animations__ behind feature flags and built audio / voice-over systems with regulatory variants."
+				"Implemented regulatory and compliance features and operator-specific branding for multiple game skins.",
+				"**Engineered complex interactive betting UX**: drag-and-drop chip placement with distance/scaling math, bet and table-limit validation, real-time bet statistics and winner lists.",
+				"Worked across backend, Unreal, hardware, studio and AI-recognition teams, from a 3-person UI team.",
+				"Integrated __Rive real-time animations__ behind feature flags and built audio / voice-over systems with regulatory variants.",
+				"**Automated routine Jira, wiki and GitLab tasks** with skills I wrote myself, using Claude, Codex, DeepSeek and Ollama."
 			],
 			"keywords": [
 				"TypeScript",
@@ -69,9 +69,9 @@
 			"summary": "**Built and owned the core technology** for Diesel Puppet, a casual HTML5 instant-games studio, across roughly five years. Designed and maintained a shared __TypeScript/PixiJS/Preact game engine__ (dp-instant) and its __NestJS/Firebase backend__, used to ship the same game codebase to ==7+ web platforms== including Facebook Instant Games, VK, OK.ru, Yandex Games, GameDistribution and YouTube Playables.",
 			"highlights": [
 				"**Headed the web games department and led its projects**, reporting to the owners and handling clients and publishers.",
+				"**Built several titles end to end** on that platform: Chain Cube 3D, a 3D physics puzzle (Babylon.js/cannon.js); Hidden Object: Brain Teaser; a block-fit puzzle game; an asynchronous multiplayer word game; and the core simulation engine for a territory-conquest strategy game built with an __entity-component-system architecture__.",
 				"Built the backend systems behind these games: a Firebase-backed Messenger bot service, and its successor, a __multi-tenant NestJS backend__ serving ==8+ titles== with shared auth, scoring, leaderboards, in-game payments and an asynchronous challenge/matchmaking system.",
-				"Set up and iterated on the studio's __CI/CD release pipeline__, including a migration from Bitbucket Pipelines to GitHub Actions.",
-				"**Built several titles end to end** on that platform: Chain Cube 3D, a 3D physics puzzle (Babylon.js/cannon.js); Hidden Object: Brain Teaser; a block-fit puzzle game; an asynchronous multiplayer word game; and the core simulation engine for a territory-conquest strategy game built with an __entity-component-system architecture__."
+				"Set up and iterated on the studio's __CI/CD release pipeline__, including a migration from Bitbucket Pipelines to GitHub Actions."
 			],
 			"keywords": [
 				"TypeScript",
@@ -319,16 +319,21 @@
 			"keywords": ["TypeScript", "JavaScript", "HTML / CSS", "Node.js"]
 		},
 		{
-			"name": "AI & agents",
+			"name": "Frontend",
 			"keywords": [
-				"LLM agents",
-				"Agentic workflows",
-				"Claude",
-				"Codex",
-				"DeepSeek",
-				"Ollama",
-				"OpenClaw"
+				"React",
+				"MobX",
+				"Redux",
+				"Preact",
+				"PostCSS / CSS Modules",
+				"Storybook",
+				"WebSocket",
+				"i18n"
 			]
+		},
+		{
+			"name": "Testing",
+			"keywords": ["Jest", "React Testing Library", "WDIO visual regression", "Playwright"]
 		},
 		{
 			"name": "Backend & infrastructure",
@@ -346,21 +351,16 @@
 			]
 		},
 		{
-			"name": "Frontend",
+			"name": "AI & agents",
 			"keywords": [
-				"React",
-				"MobX",
-				"Redux",
-				"Preact",
-				"PostCSS / CSS Modules",
-				"Storybook",
-				"WebSocket",
-				"i18n"
+				"LLM agents",
+				"Agentic workflows",
+				"Claude",
+				"Codex",
+				"DeepSeek",
+				"Ollama",
+				"OpenClaw"
 			]
-		},
-		{
-			"name": "Testing",
-			"keywords": ["Jest", "React Testing Library", "WDIO visual regression", "Playwright"]
 		},
 		{
 			"name": "Games",
@@ -397,7 +397,7 @@
 	],
 	"meta": {
 		"canonical": "https://slavshik.me/cv/",
-		"pdfRole": "Forward Deployed Engineer",
+		"pdfRole": "Frontend Developer",
 		"version": "v1.0.0",
 		"openToWork": true
 	}

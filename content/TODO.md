@@ -17,12 +17,31 @@ gap: a gap is left as a gap.
   was used, for how long and for what, only Alexander can say; until he does,
   no line claims more. The "Full-Stack" headline rests on the Diesel Puppet
   NestJS/Firebase backend.
-- **The Evolution agent skills have no measure (2026-11-30).** The branch now
-  tailors to Bolt's Forward Deployed Engineer posting, where the work is
-  "measured on a number they care about", and the skills are the lead line.
-  What is missing is the Y: which tasks they took over, who else used them,
-  and what that saved. Only Alexander can say; the line stays a duty until he
-  does. The Luxoft version of this branch is commit `75d6eeb`.
+- **The Evolution agent skills have no measure (2026-11-30).** Raised when the
+  branch tailored to Bolt's Forward Deployed Engineer posting, where the work
+  is "measured on a number they care about", and the skills were the lead
+  line. What is missing is the Y: which tasks they took over, who else used
+  them, and what that saved. Only Alexander can say; the line stays a duty
+  until he does. The Luxoft version of this branch is commit `75d6eeb`, the
+  Bolt version `acb0c25`.
+- **emagine's Frontend Developer posting asks for what the CV cannot show
+  (2026-12-13).** The branch now tailors to it (`portal.emagine.org/jobs/182663`).
+  The portal cannot be read from here; the text used is LinkedIn's copy of the
+  only emagine posting by that title in the month before, LinkedIn job
+  `4458976016` — Lisbon, Braga or Coimbra, hybrid. If 182663 is another role,
+  the tailoring still fits a frontend web role, but this note may not.
+    - **Mandatory: "a minimum of 5 years of hands-on experience with Angular
+      (v8+)", and "candidates must be living in Portugal".** Angular has no
+      source anywhere and is not claimed. Residency is Alexander's to answer.
+    - **Nice to have: a CMS (Optimizely preferred), Vue.js, Java.** The first two
+      have no source and are not claimed. Java's only source is Playtika's tech
+      line — Java for Adobe Native Extensions, 2014 — which renders nowhere,
+      because Playtika is in Earlier. Whether that belongs in `skills` is his
+      call; it was not moved.
+    - **What was done instead:** headline and summary back on frontend work,
+      Evolution's React, testing and layout lines first, Exadel named in the
+      summary as the one web job outside games, Skills leading with Frontend and
+      Testing. Nothing new is claimed.
 
 - **AI positioning, as it stands after 2026-09-15.** Agentic workflows are
   mainly personal, with use at Evolution: routine Jira, wiki and GitLab
