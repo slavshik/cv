@@ -290,6 +290,13 @@
 			"image": "color-galaxy.jpg"
 		},
 		{
+			"name": "Piano playable ad",
+			"type": "Playable ad on PixiJS 4",
+			"entity": "Gismart (Flime)",
+			"url": "https://slavshik.me/cv/work/play/piano/",
+			"image": "piano-playable-ad.jpg"
+		},
+		{
 			"name": "Legendary Dragons",
 			"type": "Slot game",
 			"entity": "Skywind Group",

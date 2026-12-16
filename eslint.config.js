@@ -4,7 +4,15 @@ import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
 	{
-		ignores: ['dist', 'node_modules', 'test-results', 'playwright-report', '.claude'],
+		ignores: [
+			'dist',
+			'node_modules',
+			'test-results',
+			'playwright-report',
+			'.claude',
+			// Builds of old work, copied in as they shipped. Not source.
+			'public/work/play',
+		],
 	},
 	js.configs.recommended,
 	tseslint.configs.recommended,

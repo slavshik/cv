@@ -15,3 +15,7 @@ package-lock.json
 # Written by `jobsweep publish`, one file per sweep. Machine output that no
 # hand edits: reformatting it would put a diff in every run for nothing.
 content/jobs
+
+# Builds of old work under /cv/work/play/, copied in as they shipped. Not
+# source, and reformatting them would be a 3 MB diff for nothing.
+public/work/play
