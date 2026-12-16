@@ -267,6 +267,13 @@
 			"image": "chain-cube.jpg"
 		},
 		{
+			"name": "Nine Blocks",
+			"type": "Block puzzle",
+			"entity": "Diesel Puppet",
+			"url": "https://slavshik.me/cv/work/play/nineblocks/",
+			"image": "nine-blocks.jpg"
+		},
+		{
 			"name": "Basketball FRVR",
 			"type": "HTML5 sports game",
 			"entity": "FRVR",
