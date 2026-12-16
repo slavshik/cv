@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { createReadStream, existsSync, readFileSync, readdirSync } from 'node:fs';
+import { resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig, type Plugin } from 'vite';
 import { parseJobDay, renderJobs, type JobDay } from './src/jobs.ts';
@@ -55,6 +56,8 @@ const readJobs = (): JobDay[] => {
 	return files.map((f) => parseJobDay(JSON.parse(readFileSync(`${JOBS}/${f}`, 'utf8')), f));
 };
 
+const PLAY = fileURLToPath(new URL('public/work/play', import.meta.url));
+
 const bakePages = (): Plugin => ({
 	name: 'bake-pages',
 
@@ -90,6 +93,25 @@ const bakePages = (): Plugin => ({
 				return;
 			}
 			res.setHeader('content-type', 'application/pdf');
+			createReadStream(file).pipe(res);
+		});
+
+		/*
+		 * The playable builds under public/work/play/ are folders linked by
+		 * their folder URL. Pages answers that with the folder's index.html;
+		 * the dev server does not look inside public/ for one, falls back to
+		 * the CV and answers 200 — so the link opens the CV, not the game.
+		 * Do what Pages does. The resolved path must stay inside PLAY.
+		 */
+		server.middlewares.use((req, res, next) => {
+			const url = (req.url ?? '').split('?')[0] ?? '';
+			const prefix = '/cv/work/play/';
+			if (!url.startsWith(prefix) || !url.endsWith('/')) return next();
+
+			const file = resolve(PLAY, decodeURIComponent(url.slice(prefix.length)), 'index.html');
+			if (!file.startsWith(PLAY + sep) || !existsSync(file)) return next();
+
+			res.setHeader('content-type', 'text/html; charset=utf-8');
 			createReadStream(file).pipe(res);
 		});
 	},
