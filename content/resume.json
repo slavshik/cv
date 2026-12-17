@@ -121,7 +121,7 @@
 			"keywords": ["TypeScript", "Babylon.js", "Preact"],
 			"highlights": [
 				"**Built the core gameplay** for __Color Galaxy__, a 3D io game in the vein of paper.io, and took it to release on Facebook Instant. It was later reworked as Galaxy.io and shipped on Snapchat Games, after I had left.",
-				"Developed a range of 2D games in a team of two developers, among them Fireballs and Friends, plus __two 3D games__ for Facebook Instant."
+				"Developed a range of 2D games in a team of two developers, plus __two 3D games__ for Facebook Instant, one of them Fireballs and Friends."
 			]
 		},
 		{
@@ -295,6 +295,14 @@
 			"url": "https://www.youtube.com/watch?v=j92y8b9mPBQ",
 			"description": "**Built the core gameplay** for a __3D io game__ in the vein of paper.io, released on Facebook Instant. The picture and the link are both from the later Snapchat release, which was reworked after I had left.",
 			"image": "color-galaxy.jpg"
+		},
+		{
+			"name": "Fireballs and Friends",
+			"type": "3D arcade game on Babylon.js",
+			"entity": "Gismart (Flime)",
+			"url": "https://slavshik.me/cv/work/play/fireballs3d/",
+			"description": "**Built the game** on __Babylon.js__ for Facebook Instant: fire at a tower to knock it down floor by floor, without hitting the barriers that circle it. The demo is the gameplay alone, without the Facebook layer.",
+			"image": "fireballs-3d.jpg"
 		},
 		{
 			"name": "Piano playable ad",

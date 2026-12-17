@@ -60,7 +60,9 @@ gap: a gap is left as a gap.
     - **Chain Cube 3D** is the 3D physics puzzle (Babylon.js/cannon.js) at Diesel
       Puppet;
     - **Hidden Object: Brain Teaser** is the hidden-object title there;
-    - **Fireballs and Friends** is one of the 2D games at Gismart;
+    - **Fireballs and Friends** is one of the two 3D games at Gismart, on
+      Babylon.js — corrected by Alexander on 2026-12-17; it was filed here as
+      2D. Its standalone demo is at `/cv/work/play/fireballs3d/`;
     - **Color Galaxy** was already named in the Gismart entry.
 
     All four are now in the highlights instead, and they stay there.

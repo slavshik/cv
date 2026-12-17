@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, width=device-width, height=device-height">
+    <title>Fire Balls 3D — demo</title>
+    <style>html, body { margin: 0; height: 100%; overflow: hidden; background: #5fb8e8; touch-action: none; } canvas { display: block; outline: none; }</style>
+    <script>
+        // No-op Facebook Instant Games stub: the demo runs standalone, outside Messenger.
+        window.FBInstant = (function stub() {
+            var fn = function () { return Promise.resolve(); };
+            return new Proxy(fn, {
+                get: function (t, k) { return k === "then" ? undefined : k === "getSupportedAPIs" ? function () { return []; } : stub(); },
+                apply: function () { return Promise.resolve(); }
+            });
+        })();
+    </script>
+</head>
+<body>
+<script type="text/javascript" src="pepjs.506510e1.js"></script><script type="text/javascript" src="main.21da451a.js"></script></body>
+</html>
