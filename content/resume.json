@@ -264,6 +264,8 @@
 			"name": "Chain Cube 3D",
 			"type": "3D physics puzzle",
 			"entity": "Diesel Puppet",
+			"url": "https://slavshik.me/cv/work/play/chaincube/",
+			"description": "**Built the game** on Babylon.js, with __cannon.js physics in a Web Worker__: shoot numbered cubes down a lane and merge equal ones into the next power of two. The demo is the standalone web build, without ads or a social network around it.",
 			"image": "chain-cube.jpg"
 		},
 		{

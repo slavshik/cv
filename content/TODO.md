@@ -167,10 +167,14 @@ gap: a gap is left as a gap.
   no CEFR field. `languages` is optional in `src/resume.ts` and absent from the
   data; `languageRow` and the `Language` type stay, so putting the array back is
   the whole of the work. Same shape as the `projects` decision above.
-- **Chain Cube 3D has a picture and no link.** Alexander sent the screenshot on
+- **Chain Cube 3D's link is its own demo.** Alexander sent the screenshot on
   2026-09-15; the game itself is behind the Facebook login wall the table below
-  records, so the entry carries `image` and no `url` and renders as an unlinked
-  card. Three screenshots came in that evening; the third is the one in use.
+  records, so the entry carried `image` and no `url` until 2026-12-18, when the
+  standalone demo went up at `/cv/work/play/chaincube/`. It is the game's own
+  `ls` build (localStorage, no ads, no SDK), compiled against the local
+  `dp-instant` sources with Sentry, Google Fonts and the Babylon inspector
+  taken out, so it makes no request beyond its own folder. Three screenshots
+  came in on 2026-09-15; the third is the one in use.
   **The crop fits the whole board, it does not frame the cubes.** Alexander's
   words: a crop of the field crops the game. The board is portrait and the box
   on the page is 1.6, so the width is made up with the game's own brown

@@ -1,0 +1,78 @@
+<!doctype html><html lang="en"><head><title>Chain Cube: 2048 merge</title><meta charset="utf-8"><meta name="description" content="Chain Cube: shoot numbered cubes and merge equal ones into the next power of two. A 3D physics puzzle on Babylon.js."><meta name="format-detection" content="telephone-no"><meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no,width=device-width,height=device-height"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="format-detection" content="telephone=no"><script>gtag = function () {}</script><style>body, html {
+            margin: 0;
+            height: 100%;
+            overflow: hidden;
+            background: black;
+        }
+
+        #game-root {
+            position: absolute;
+            z-index:100;
+        }
+
+        #game-canvas, #game-root {
+            width: 100%;
+            height: 100%;
+        }</style><script>window["LS_OPTIONS"] = {
+                "gameId":"chain-cube_"
+        };</script><script>function gC(n) {
+            let m = document.cookie.match(new RegExp("(?:^|; )" + n.replace(/([\.$?*|{}\(\)\[\]\\\/\+^])/g, '\\$1') + "=([^;]*)"));
+            return m ? decodeURIComponent(m[1]) : undefined;
+        }
+
+        function gLs(n){
+            return localStorage ? localStorage.getItem(n) : undefined;
+        }
+
+        function getUserId(){
+            let usrKey = "lschain-cube_usr";
+            let v = gLs(usrKey) || gC(usrKey);
+            return v && v !== "anonymous" ? v : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
+                var r = Math.random()*16|0, v = c == 'x' ? r : (r&0x3|0x8);
+                return v.toString(16);
+            });
+        }
+
+        (function(b) {
+            var _loaded = 0;
+            Object.defineProperty(b, "loaded", {
+                set: function(v) {
+                    _loaded = v;
+                },
+                get: function() {
+                    return _loaded;
+                }
+            });
+            b.onLoaded = function() {
+                b.ready = true;
+                while (b.cbc.length) {
+                    var cb = b.cbc.pop();
+                    cb && cb();
+                }
+            };
+
+        function waitForSDK(){
+            
+            var id=getUserId();
+            
+            if (typeof gtag !== "undefined") {
+                
+                gtag("config", window.GOOGLE_ANALYTICS_KEY, {
+                                    analytics_storage: "denied",
+                                    anonymize_ip: true,
+                                    user_id: id,
+                                    client_id: id,
+                                    app_version: window.GOOGLE_ANALYTICS_APP_VERSION
+                                });
+                                gtag("event", "session_start");
+                            
+                }
+
+                b.params = b.params || {};
+                b.params.guid = id;
+                b.onLoaded();
+        }
+
+        waitForSDK();
+
+        })(window.__diffbus = {ready: false, cbc: [],params:undefined});</script><script defer="defer" src="main.46ec507b.js"></script><link href="main.25a0e68d.css" rel="stylesheet"></head><body><div id="game-root"><canvas id="game-canvas"></canvas></div></body></html>
