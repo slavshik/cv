@@ -173,14 +173,17 @@ gap: a gap is left as a gap.
   standalone demo went up at `/cv/work/play/chaincube/`. It is the game's own
   `ls` build (localStorage, no ads, no SDK), compiled against the local
   `dp-instant` sources with Sentry, Google Fonts and the Babylon inspector
-  taken out, so it makes no request beyond its own folder. Three screenshots
-  came in on 2026-09-15; the third is the one in use.
+  taken out, so it makes no request beyond its own folder. It is the version
+  with surroundings: the six glTF scenes from the 2021 `surroundings` branch,
+  which the shipped builds only ever reached through a dev cheat, are shown
+  one per level (`level mod 6`, Winter first), as `chain-cube-pixi` does.
   **The crop fits the whole board, it does not frame the cubes.** Alexander's
   words: a crop of the field crops the game. The board is portrait and the box
-  on the page is 1.6, so the width is made up with the game's own brown
-  backdrop either side rather than by cutting the field — padding that reads as
-  part of the picture, because it is. Its kind — "3D physics puzzle" — is the
-  Diesel Puppet work entry's own words, not a new claim.
+  on the page is 1.6, so the width is made up with what surrounds it rather
+  than by cutting the field. The picture was one of three screenshots he sent
+  on 2026-09-15, on a plain brown backdrop; since 2026-12-18 it is a 1280×800
+  frame of the demo's first level, Winter, scaled to 640×400. Its kind — "3D
+  physics puzzle" — is the Diesel Puppet work entry's own words, not a new claim.
 - **Color Galaxy's picture is the Snapchat build, and the entry says so.** A
   press triptych of three phone screens, sent 2026-09-15, cropped to 1.6 with
   all three panels kept. The Bitmoji avatars and the "Leave" button date it:
