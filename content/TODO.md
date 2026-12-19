@@ -24,8 +24,31 @@ gap: a gap is left as a gap.
   them, and what that saved. Only Alexander can say; the line stays a duty
   until he does. The Luxoft version of this branch is commit `75d6eeb`, the
   Bolt version `acb0c25`.
+- **Simon-Kucher's AI Lab asks for an AI engineer the sources do not show
+  (2026-12-19).** The branch now tailors to requisition 4577 on
+  `simon-kucher.csod.com`, which cannot be read from here. Two Warsaw AI Lab
+  postings went up on LinkedIn the same day: **AI Engineer** (`4502539760`),
+  whose text was used, and **AI Full-Stack Engineer** (`4502550267`), which
+  could not be read. Which one 4577 is, only Alexander can say; `pdfRole` names
+  the first and is the only thing to change if it is the second. The data is
+  the Bolt version (`acb0c25`) with one phrase added — the agent skills are
+  said to run on "commercial and open models", which is what Claude and Codex
+  against DeepSeek and Ollama already are.
+    - **Asked for, with no source, and not claimed:** "strong Python skills" with
+      Hugging Face Transformers, LangChain and LangGraph; vector databases and
+      RAG; LLM inference and model monitoring; Azure or AWS; "at least 2 years
+      focused on AI and GenAI". Python stays where the Python note above puts
+      it — Alexander's own agent projects.
+    - **"A standout university degree in a relevant field."** The page carries
+      an associate's degree and BSUIR left unfinished, which is what the
+      sources say. Nothing to change; worth Alexander knowing before he applies.
+    - **What the CV does answer:** LLMs integrated into business workflows (the
+      Jira, wiki and GitLab skills), end-to-end ownership from an empty
+      repository to production, a backend as well as a client, CI/CD, and work
+      with non-engineers — the owners, clients and publishers at Diesel Puppet,
+      five other teams at Evolution.
 - **emagine's Frontend Developer posting asks for what the CV cannot show
-  (2026-12-13).** The branch now tailors to it (`portal.emagine.org/jobs/182663`).
+  (2026-12-13).** Tailored in `f63639f` (`portal.emagine.org/jobs/182663`).
   The portal cannot be read from here; the text used is LinkedIn's copy of the
   only emagine posting by that title in the month before, LinkedIn job
   `4458976016` — Lisbon, Braga or Coimbra, hybrid. If 182663 is another role,
