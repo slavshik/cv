@@ -24,8 +24,35 @@ gap: a gap is left as a gap.
   them, and what that saved. Only Alexander can say; the line stays a duty
   until he does. The Luxoft version of this branch is commit `75d6eeb`, the
   Bolt version `acb0c25`.
+- **Svitla's Senior Front End Developer (React / 3D Graphics) (2026-12-24).**
+  The branch now tailors to `svitla.com/career/job/senior-front-end-developer-1796812010`,
+  which the sandbox cannot reach; the text used is LinkedIn job `4504878908`,
+  the only Svitla posting by that title in Poland that month, for a client
+  that makes flat-roof solar racking: rooftop layout in 2D, racking in 3D,
+  AutoCAD exchange. The svitla.com slug carries no "React / 3D Graphics", so
+  whether the two are one posting is not checked. Rebuilt from `main`'s data,
+  not from the Simon-Kucher version.
+    - **Asked for, with no source, and not claimed:** WebGPU; AutoCAD or
+      SolidWorks, DWG/DXF and STEP files; integrating AI computer-vision or
+      layout models into a product; SASS; REST APIs by name; "proven daily use"
+      of coding agents "with a disciplined review-and-test workflow" — the
+      agent skills at Evolution are the source, and they say neither "daily"
+      nor how their output was reviewed.
+    - **WebAssembly "in production"** is answered only by Land.io, a side
+      project: a Rust engine compiled to WebAssembly with a Three.js renderer.
+      It is named in the summary as his own, because `projects` never reaches
+      the PDF and the summary is the only place the PDF can carry it. Three.js
+      and "WebAssembly (Rust)" were added to the graphics skills on the same
+      source. Whether Land.io is live, and how far it went, only Alexander can
+      say.
+    - **What the CV does answer:** React/Redux/MobX and TypeScript for 3+
+      years; 2D and 3D in the browser for longer — PixiJS, Babylon.js, cannon.js,
+      an entity-component-system engine; geometry in UI (drag-and-drop with
+      distance and scaling math); low-end performance work at FRVR; Jest, React
+      Testing Library and visual regression; Codex and Claude, which is the
+      harness the team uses; GitHub, GitLab and Bitbucket.
 - **Simon-Kucher's AI Lab asks for an AI engineer the sources do not show
-  (2026-12-19).** The branch now tailors to requisition 4577 on
+  (2026-12-19).** Tailored in `1a0d140`, to requisition 4577 on
   `simon-kucher.csod.com`, which cannot be read from here. Two Warsaw AI Lab
   postings went up on LinkedIn the same day: **AI Engineer** (`4502539760`),
   whose text was used, and **AI Full-Stack Engineer** (`4502550267`), which
