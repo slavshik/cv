@@ -26,12 +26,12 @@ gap: a gap is left as a gap.
   Bolt version `acb0c25`.
 - **Svitla's Senior Front End Developer (React / 3D Graphics) (2026-12-24).**
   The branch now tailors to `svitla.com/career/job/senior-front-end-developer-1796812010`,
-  which the sandbox cannot reach; the text used is LinkedIn job `4504878908`,
-  the only Svitla posting by that title in Poland that month, for a client
-  that makes flat-roof solar racking: rooftop layout in 2D, racking in 3D,
-  AutoCAD exchange. The svitla.com slug carries no "React / 3D Graphics", so
-  whether the two are one posting is not checked. Rebuilt from `main`'s data,
-  not from the Simon-Kucher version.
+  remote from anywhere in Poland, for a client that makes flat-roof solar
+  racking: rooftop layout in 2D, racking in 3D, AutoCAD exchange. The text was
+  first read from LinkedIn job `4504878908` and then checked against
+  svitla.com's own job record: same title, same requirements and
+  responsibilities word for word. Rebuilt from `main`'s data, not from the
+  Simon-Kucher version.
     - **Asked for, with no source, and not claimed:** WebGPU; AutoCAD or
       SolidWorks, DWG/DXF and STEP files; integrating AI computer-vision or
       layout models into a product; SASS; REST APIs by name; "proven daily use"
