@@ -1,0 +1,720 @@
+{
+ "date": "2026-12-25",
+ "swept": 550,
+ "dropped": {
+  ".NET": 2,
+  "AAA studio (C++)": 7,
+  "Angular": 20,
+  "C++": 3,
+  "Unity": 2,
+  "Vue": 1,
+  "YC, not open to Poland": 146,
+  "below the line": 246,
+  "mobile native": 8,
+  "not an engineering role": 21,
+  "off-role": 6,
+  "too junior": 18
+ },
+ "jobs": [
+  {
+   "title": "JavaScript Game Developer (Pixi.js)",
+   "company": "3 Oaks Gaming",
+   "loc": "Poland",
+   "posted": "2026-12-13",
+   "url": "https://pl.linkedin.com/jobs/view/javascript-game-developer-pixi-js-at-3-oaks-gaming-4501789064",
+   "score": 14,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Frontend Developer (iGaming)",
+   "company": "IGT",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-17",
+   "url": "https://pl.linkedin.com/jobs/view/frontend-developer-igaming-at-igt-4490483348",
+   "score": 12,
+   "new": false,
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "title": "Senior Engineer, Gameplay",
+   "company": "Game Companies",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-11-26",
+   "url": "https://pl.linkedin.com/jobs/view/senior-engineer-gameplay-at-game-companies-4501605317",
+   "score": 11,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Frontend Gameplay Developer",
+   "company": "Evolution",
+   "loc": "Sofia, Sofia City, Bulgaria",
+   "posted": "2026-11-25",
+   "url": "https://bg.linkedin.com/jobs/view/frontend-gameplay-developer-at-evolution-4493417846",
+   "score": 10,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Senior Frontend engineer - UI focus (React, Typescript) (m/f/x)",
+   "company": "Dynatrace",
+   "loc": "Linz, Upper Austria, Austria",
+   "posted": "2026-12-14",
+   "url": "https://at.linkedin.com/jobs/view/senior-frontend-engineer-ui-focus-react-typescript-m-f-x-at-dynatrace-4502210312",
+   "score": 10,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Game Developer (frontend)",
+   "company": "Hacksaw Studios",
+   "loc": "Stockholm, Stockholm County, Sweden",
+   "posted": "2026-12-16",
+   "url": "https://se.linkedin.com/jobs/view/game-developer-frontend-at-hacksaw-studios-4493035307",
+   "score": 10,
+   "new": false,
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "title": "Senior Game Developer",
+   "company": "Playson",
+   "loc": "European Union",
+   "posted": "2026-12-08",
+   "url": "https://www.linkedin.com/jobs/view/senior-game-developer-at-playson-4440841075",
+   "score": 9,
+   "new": false,
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "title": "Développeur front-end Senior React / Next.js H/F",
+   "company": "SQLI",
+   "loc": "Levallois-Perret, Île-de-France, France",
+   "posted": "2026-12-08",
+   "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-front-end-senior-react-next-js-h-f-at-sqli-4364334126",
+   "score": 9,
+   "new": false,
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "title": "Senior Game Developer",
+   "company": "Relax Gaming Ltd",
+   "loc": "Stockholm, Stockholm County, Sweden",
+   "posted": "2026-12-10",
+   "url": "https://se.linkedin.com/jobs/view/senior-game-developer-at-relax-gaming-ltd-4500878314",
+   "score": 9,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Frontend Engineer – React \u0026 TypeScript",
+   "company": "rindus",
+   "loc": "Málaga, Andalusia, Spain",
+   "posted": "2026-12-14",
+   "url": "https://es.linkedin.com/jobs/view/frontend-engineer-%E2%80%93-react-typescript-at-rindus-4492609581",
+   "score": 8,
+   "new": true,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "title": "Front-end Software Engineer (React/TypeScript)",
+   "company": "Software Mind",
+   "loc": "Bucharest, Romania",
+   "posted": "2026-12-16",
+   "url": "https://ro.linkedin.com/jobs/view/front-end-software-engineer-react-typescript-at-software-mind-4502148486",
+   "score": 8,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Senior Frontend Developer (w/m/d)",
+   "company": "Travian Games",
+   "loc": "Munich, Bavaria, Germany",
+   "posted": "2026-12-21",
+   "url": "https://de.linkedin.com/jobs/view/senior-frontend-developer-w-m-d-at-travian-games-4502881793",
+   "score": 8,
+   "new": true,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "title": "Front End Software Engineer (React/ Typescript)",
+   "company": "Santander Consumer Finance Global Services",
+   "loc": "Boadilla del Monte, Community of Madrid, Spain",
+   "posted": "2026-12-24",
+   "url": "https://es.linkedin.com/jobs/view/front-end-software-engineer-react-typescript-at-santander-consumer-finance-global-services-4492986518",
+   "score": 8,
+   "new": false,
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "title": "Senior Software Engineer",
+   "company": "Sportradar",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-11-25",
+   "url": "https://pl.linkedin.com/jobs/view/senior-software-engineer-at-sportradar-4494630023",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "title": "Full-Stack TypeScript Developer (m/w/d) (React/Next.js)",
+   "company": "Bootsschule1",
+   "loc": "Grünwald, Bavaria, Germany",
+   "posted": "2026-11-29",
+   "url": "https://de.linkedin.com/jobs/view/full-stack-typescript-developer-m-w-d-react-next-js-at-bootsschule1-4494293195",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "title": "Senior AEM Frontend Developer (f/m/x)",
+   "company": "Sii Poland",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-03",
+   "url": "https://pl.linkedin.com/jobs/view/senior-aem-frontend-developer-f-m-x-at-sii-poland-4495716022",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "title": "Ingénieur Front-end Senior React (F/H)",
+   "company": "Cabinet EKINOX",
+   "loc": "Levallois-Perret, Île-de-France, France",
+   "posted": "2026-12-04",
+   "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-front-end-senior-react-f-h-at-cabinet-ekinox-4482088919",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "title": "Frontend / Fullstack Web Engineer (Next.js)",
+   "company": "Billennium",
+   "loc": "Poland",
+   "posted": "2026-12-07",
+   "url": "https://pl.linkedin.com/jobs/view/frontend-fullstack-web-engineer-next-js-at-billennium-4499227559",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Staff Frontend Product Engineer, Consumer Alliance",
+   "company": "HelloFresh",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-10",
+   "url": "https://pl.linkedin.com/jobs/view/staff-frontend-product-engineer-consumer-alliance-at-hellofresh-4484706838",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "title": "Senior Frontend Developer",
+   "company": "Cavendish Professionals",
+   "loc": "Warsaw Metropolitan Area",
+   "posted": "2026-12-10",
+   "url": "https://pl.linkedin.com/jobs/view/senior-frontend-developer-at-cavendish-professionals-4498701366",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Lead Frontend Engineer",
+   "company": "Nordea",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-10",
+   "url": "https://pl.linkedin.com/jobs/view/lead-frontend-engineer-at-nordea-4492053104",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "title": "Senior Frontend Developer - Technical Leader",
+   "company": "EY",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-11",
+   "url": "https://pl.linkedin.com/jobs/view/senior-frontend-developer-technical-leader-at-ey-4499172560",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Lead Backend (Node.js/ Nest.js)",
+   "company": "ZEXTER",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-12",
+   "url": "https://pl.linkedin.com/jobs/view/lead-backend-node-js-nest-js-at-zexter-4500534801",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Senior Frontend React Developer",
+   "company": "Astek",
+   "loc": "Barcelona, Catalonia, Spain",
+   "posted": "2026-12-14",
+   "url": "https://es.linkedin.com/jobs/view/senior-frontend-react-developer-at-astek-4499970522",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Senior Frontend Engineer - B2B",
+   "company": "Fresha",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-15",
+   "url": "https://pl.linkedin.com/jobs/view/senior-frontend-engineer-b2b-at-fresha-4486819381",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "title": "Senior Frontend Engineer",
+   "company": "Trading 212",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-18",
+   "url": "https://pl.linkedin.com/jobs/view/senior-frontend-engineer-at-trading-212-4493845668",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "title": "Senior SAP HCM Frontend Developer with German",
+   "company": "DXC Technology",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-22",
+   "url": "https://pl.linkedin.com/jobs/view/senior-sap-hcm-frontend-developer-with-german-at-dxc-technology-4435224681",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "title": "Staff Software Engineer, Frontend - Fintech Platform (m/f/n)",
+   "company": "InPost",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-22",
+   "url": "https://pl.linkedin.com/jobs/view/staff-software-engineer-frontend-fintech-platform-m-f-n-at-inpost-4487104256",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-11-11"
+  },
+  {
+   "title": "Senior Full Stack Engineer (Node/React) - Remote",
+   "company": "Kake",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-23",
+   "url": "https://pl.linkedin.com/jobs/view/senior-full-stack-engineer-node-react-remote-at-kake-4483477255",
+   "score": 7,
+   "new": false,
+   "firstSeen": "2026-10-30"
+  },
+  {
+   "title": "Lead Programmer - Freelance Talent Pool (2027 Opportunities)",
+   "company": "Keywords Studios",
+   "loc": "Poland",
+   "posted": "2026-11-25",
+   "url": "https://pl.linkedin.com/jobs/view/lead-programmer-freelance-talent-pool-2027-opportunities-at-keywords-studios-4494613750",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Senior A.I. Programmer - Freelance Talent Pool (2027 Opportunities)",
+   "company": "Keywords Studios",
+   "loc": "Poland",
+   "posted": "2026-11-25",
+   "url": "https://pl.linkedin.com/jobs/view/senior-a-i-programmer-freelance-talent-pool-2027-opportunities-at-keywords-studios-4494607888",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Senior Node.js Engineer",
+   "company": "Snatch UP Jobs",
+   "loc": "Tarnów, Małopolskie, Poland",
+   "posted": "2026-12-01",
+   "url": "https://pl.linkedin.com/jobs/view/senior-node-js-engineer-at-snatch-up-jobs-4496254774",
+   "score": 6,
+   "new": true,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "title": "Senior Frontend Engineer",
+   "company": "ClickUp",
+   "loc": "Poland",
+   "posted": "2026-12-03",
+   "url": "https://pl.linkedin.com/jobs/view/senior-frontend-engineer-at-clickup-4407699904",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "title": "Associate Front End Developer",
+   "company": "Light \u0026 Wonder - iGaming",
+   "loc": "Sofia, Sofia City, Bulgaria",
+   "posted": "2026-12-06",
+   "url": "https://bg.linkedin.com/jobs/view/associate-front-end-developer-at-light-wonder-igaming-4447025125",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "title": "Tech Lead (f/m/d)",
+   "company": "Ten Square Games",
+   "loc": "Wrocław, Dolnośląskie, Poland",
+   "posted": "2026-12-10",
+   "url": "https://pl.linkedin.com/jobs/view/tech-lead-f-m-d-at-ten-square-games-4478509084",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "title": "Lead Frontend Engineer",
+   "company": "Nordea",
+   "loc": "Gdynia, Pomorskie, Poland",
+   "posted": "2026-12-10",
+   "url": "https://pl.linkedin.com/jobs/view/lead-frontend-engineer-at-nordea-4492053107",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Web \u0026 Growth Engineer",
+   "company": "Game Companies",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-14",
+   "url": "https://pl.linkedin.com/jobs/view/web-growth-engineer-at-game-companies-4500367196",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Software Engineer 4/5 - Content, Business Products and Games Engineering",
+   "company": "Netflix",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-14",
+   "url": "https://pl.linkedin.com/jobs/view/software-engineer-4-5-content-business-products-and-games-engineering-at-netflix-4475623246",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "title": "Senior Frontend Developer",
+   "company": "findev",
+   "loc": "Mazowieckie, Poland",
+   "posted": "2026-12-15",
+   "url": "https://pl.linkedin.com/jobs/view/senior-frontend-developer-at-findev-4502639754",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Senior Software Engineer (Front-End), Poland",
+   "company": "OneRail",
+   "loc": "Cracow, Małopolskie, Poland",
+   "posted": "2026-12-15",
+   "url": "https://pl.linkedin.com/jobs/view/senior-software-engineer-front-end-poland-at-onerail-4488609075",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-11-17"
+  },
+  {
+   "title": "Games Solutions Engineer 5",
+   "company": "Netflix",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-16",
+   "url": "https://pl.linkedin.com/jobs/view/games-solutions-engineer-5-at-netflix-4493072045",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Front-end Software Engineer 2 (React)",
+   "company": "Allegro",
+   "loc": "Poznań, Wielkopolskie, Poland",
+   "posted": "2026-12-18",
+   "url": "https://pl.linkedin.com/jobs/view/front-end-software-engineer-2-react-at-allegro-4503989959",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Lead Game Programmer",
+   "company": "Triband",
+   "loc": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
+   "posted": "2026-12-18",
+   "url": "https://dk.linkedin.com/jobs/view/lead-game-programmer-at-triband-4474096771",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-10-30"
+  },
+  {
+   "title": "Senior Node.js Engineer",
+   "company": "Valtech",
+   "loc": "Poland",
+   "posted": "2026-12-23",
+   "url": "https://pl.linkedin.com/jobs/view/senior-node-js-engineer-at-valtech-4505915727",
+   "score": 6,
+   "new": true,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "title": "Staff Frontend Engineer",
+   "company": "ClickUp",
+   "loc": "Poland",
+   "posted": "2026-12-24",
+   "url": "https://pl.linkedin.com/jobs/view/staff-frontend-engineer-at-clickup-4407699905",
+   "score": 6,
+   "new": false,
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "title": "Senior React developer",
+   "company": "Luxoft",
+   "loc": "Poland",
+   "posted": "2026-11-25",
+   "url": "https://pl.linkedin.com/jobs/view/senior-react-developer-at-luxoft-4494639922",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Senior Web \u0026 Video Player Engineer - Remote",
+   "company": "Kake",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-01",
+   "url": "https://pl.linkedin.com/jobs/view/senior-web-video-player-engineer-remote-at-kake-4485095536",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-11-11"
+  },
+  {
+   "title": "(Senior) Fullstack Entwickler (m/w/d) Node.js",
+   "company": "ticket i/O GmbH",
+   "loc": "Germany",
+   "posted": "2026-12-01",
+   "url": "https://de.linkedin.com/jobs/view/senior-fullstack-entwickler-m-w-d-node-js-at-ticket-i-o-gmbh-4494815549",
+   "score": 5,
+   "new": true,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "title": "Engineering Manager, Gameplay",
+   "company": "Game Companies",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-03",
+   "url": "https://pl.linkedin.com/jobs/view/engineering-manager-gameplay-at-game-companies-4501195554",
+   "score": 5,
+   "new": true,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "title": "Senior Frontend Software Engineer",
+   "company": "Xoople",
+   "loc": "Tres Cantos, Community of Madrid, Spain",
+   "posted": "2026-12-04",
+   "url": "https://es.linkedin.com/jobs/view/senior-frontend-software-engineer-at-xoople-4478917328",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "title": "Magento Frontend Developer",
+   "company": "IT Squad",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-07",
+   "url": "https://pl.linkedin.com/jobs/view/magento-frontend-developer-at-it-squad-4499272464",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Sr. Frontend Engineer - Process Modeling Team",
+   "company": "Celonis",
+   "loc": "Madrid, Community of Madrid, Spain",
+   "posted": "2026-12-08",
+   "url": "https://es.linkedin.com/jobs/view/sr-frontend-engineer-process-modeling-team-at-celonis-4474046792",
+   "score": 5,
+   "new": true,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "title": "Développeur(se) Front-end React - H/F",
+   "company": "agap2IT France",
+   "loc": "Bordeaux, Nouvelle-Aquitaine, France",
+   "posted": "2026-12-08",
+   "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-se-front-end-react-h-f-at-agap2it-france-4496895876",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Senior UI Engineer (React)",
+   "company": "Luxoft",
+   "loc": "Krakowski, Małopolskie, Poland",
+   "posted": "2026-12-09",
+   "url": "https://pl.linkedin.com/jobs/view/senior-ui-engineer-react-at-luxoft-4500266376",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Senior UI Engineer (React)",
+   "company": "Luxoft",
+   "loc": "Cracow, Małopolskie, Poland",
+   "posted": "2026-12-09",
+   "url": "https://pl.linkedin.com/jobs/view/senior-ui-engineer-react-at-luxoft-4500257848",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Software Engineer - Frontend (M/F/D)",
+   "company": "DSV - Global Transport and Logistics",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-10",
+   "url": "https://pl.linkedin.com/jobs/view/software-engineer-frontend-m-f-d-at-dsv-global-transport-and-logistics-4499712739",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Node.js Backend Developer",
+   "company": "Magma Math",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-10",
+   "url": "https://pl.linkedin.com/jobs/view/node-js-backend-developer-at-magma-math-4500826989",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "title": "Frontend Developer (K/M)",
+   "company": "Polish Aviation Group",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-17",
+   "url": "https://pl.linkedin.com/jobs/view/frontend-developer-k-m-at-polish-aviation-group-4503491682",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Staff Software Engineer, Frontend",
+   "company": "Block Labs",
+   "loc": "Málaga, Andalusia, Spain",
+   "posted": "2026-12-17",
+   "url": "https://es.linkedin.com/jobs/view/staff-software-engineer-frontend-at-block-labs-4478406396",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-11-11"
+  },
+  {
+   "title": "Senior Developer – Next.js / Node.js (E-commerce)",
+   "company": "HCLTech",
+   "loc": "Lisbon, Portugal",
+   "posted": "2026-12-18",
+   "url": "https://pt.linkedin.com/jobs/view/senior-developer-%E2%80%93-next-js-node-js-e-commerce-at-hcltech-4502926801",
+   "score": 5,
+   "new": true,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "title": "Game Software Engineer | Remote",
+   "company": "Crossing Hurdles",
+   "loc": "Poland",
+   "posted": "2026-12-20",
+   "url": "https://pl.linkedin.com/jobs/view/game-software-engineer-remote-at-crossing-hurdles-4495376258",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Front-End Engineer (React)",
+   "company": "Blockchain.com",
+   "loc": "Paris, Île-de-France, France",
+   "posted": "2026-12-20",
+   "url": "https://fr.linkedin.com/jobs/view/front-end-engineer-react-at-blockchain-com-4344545229",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "title": "Front End Engineer, Risk Technology",
+   "company": "Balyasny Asset Management L.P.",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-21",
+   "url": "https://pl.linkedin.com/jobs/view/front-end-engineer-risk-technology-at-balyasny-asset-management-l-p-4481689132",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "title": "Développeur Front-End (React) H/F",
+   "company": "Kicklox",
+   "loc": "Paris, Île-de-France, France",
+   "posted": "2026-12-21",
+   "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-front-end-react-h-f-at-kicklox-4504566324",
+   "score": 5,
+   "new": true,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "title": "Tech Lead Engine",
+   "company": "Star Stable Entertainment AB",
+   "loc": "Stockholm, Stockholm County, Sweden",
+   "posted": "2026-12-22",
+   "url": "https://se.linkedin.com/jobs/view/tech-lead-engine-at-star-stable-entertainment-ab-4501970132",
+   "score": 5,
+   "new": true,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "title": "Senior Frontend Engineer",
+   "company": "over99",
+   "loc": "Berlin, Berlin, Germany",
+   "posted": "2026-12-22",
+   "url": "https://de.linkedin.com/jobs/view/senior-frontend-engineer-at-over99-4504614305",
+   "score": 5,
+   "new": true,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "title": "Starszy Programista Frontend - Warszawa (Mazowieckie), Polska K/M",
+   "company": "Astek",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-23",
+   "url": "https://pl.linkedin.com/jobs/view/starszy-programista-frontend-warszawa-mazowieckie-polska-k-m-at-astek-4495178682",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "title": "Full Stack Developer (Node.js",
+   "company": "Global Payments Inc.",
+   "loc": "Warsaw, Mazowieckie, Poland",
+   "posted": "2026-12-24",
+   "url": "https://pl.linkedin.com/jobs/view/full-stack-developer-node-js-at-global-payments-inc-4502693700",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "title": "Senior Back-end Engineer Node.Js - Wizz",
+   "company": "Wizz App",
+   "loc": "Paris, Île-de-France, France",
+   "posted": "2026-12-24",
+   "url": "https://fr.linkedin.com/jobs/view/senior-back-end-engineer-node-js-wizz-at-wizz-app-4444962681",
+   "score": 5,
+   "new": false,
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "title": "Senior Web \u0026 Video Player Engineer - Remote",
+   "company": "Kake",
+   "loc": "Cracow, Małopolskie, Poland",
+   "posted": "2026-12-16",
+   "url": "https://pl.linkedin.com/jobs/view/senior-web-video-player-engineer-remote-at-kake-4491627149",
+   "score": 4,
+   "new": false,
+   "firstSeen": "2026-11-30"
+  }
+ ]
+}
