@@ -330,6 +330,14 @@
 			"image": "blackjack.jpg"
 		},
 		{
+			"name": "Lumi",
+			"type": "3D character",
+			"entity": "Side projects",
+			"url": "https://lumi.slavshik.me/",
+			"description": "**Built an animated 3D puppy** as a demo for a children's learning app, on __Three.js__: shell fur, cloth ears, a face and body driven from code, and lip sync to recorded speech. It counts out loud, asks a question and reacts to the answer.",
+			"image": "lumi.jpg"
+		},
+		{
 			"name": "Land.io",
 			"type": "3D io game",
 			"entity": "Side projects",
