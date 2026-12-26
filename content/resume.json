@@ -338,6 +338,14 @@
 			"image": "lumi.jpg"
 		},
 		{
+			"name": "Yoga Gang",
+			"type": "Community website",
+			"entity": "Side projects",
+			"url": "https://yogagang.pl/",
+			"description": "**Built a one-page site** for a yoga community in Warsaw, in __plain HTML, CSS and TypeScript__ with no framework. Fonts and photographs are self-hosted, and the whole page reads without JavaScript.",
+			"image": "yoga-gang.jpg"
+		},
+		{
 			"name": "Land.io",
 			"type": "3D io game",
 			"entity": "Side projects",
