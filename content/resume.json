@@ -3,10 +3,10 @@
 	"basics": {
 		"name": "Alexander Slavschik",
 		"alternateNames": ["Aliaksandr Slaushchyk", "slavshik"],
-		"label": "Senior Frontend Engineer · Games · Agentic Workflows",
+		"label": "Senior Full-Stack Engineer · Node.js / TypeScript · React · Swift",
 		"email": "slavshik@me.com",
 		"url": "https://slavshik.me",
-		"summary": "I have been building for the browser since 2007, most of it games. **Real-money betting games over live video** at Evolution, **HTML5 instant games** at Gismart and FRVR, and, at Diesel Puppet, where I headed the web games department, the shared engine, backend and release pipeline that put one codebase on 7+ web platforms. My work spans interactive interfaces, physics-based gameplay, performance optimization for low-end devices, and shared tooling that helps small teams release regularly. I work primarily in TypeScript, choosing frameworks and engines to suit each project. I also use AI agents in my personal projects and introduced custom skills at Evolution to help with everyday Jira, wiki, and GitLab tasks.",
+		"summary": "I have been building software since 2007, most of it games. At Diesel Puppet, where I headed the web games department, I built **a multi-tenant NestJS backend** serving 8+ titles — auth, scoring, leaderboards, in-game payments, asynchronous challenges and matchmaking — together with the shared TypeScript engine and the CI/CD pipeline that put one codebase on 7+ web platforms. At Evolution I built **React and TypeScript clients** for real-money games over live video, on WebSocket transport, working with the backend, hardware and AI-recognition teams. Earlier, native iOS in Objective-C; I have also worked in Swift. I use AI agents in my own projects, and wrote skills at Evolution, on Claude, Codex, DeepSeek and Ollama, that automate routine Jira, wiki and GitLab work.",
 		"image": "portrait.webp",
 		"location": {
 			"city": "Warsaw",
@@ -36,28 +36,26 @@
 			"summary": "**Took multiple game clients from empty repository to production** — real-money live casino and game-show titles for a global iGaming platform — and maintained a portfolio of live titles played by users worldwide.",
 			"highlights": [
 				"**Built new game clients end-to-end** — project scaffolding, MobX stores, WebSocket transport and message handlers, betting grid, drag-and-drop chips, flying-chip animations, statistics and help screens.",
-				"**Engineered complex interactive betting UX**: drag-and-drop chip placement with distance/scaling math, bet and table-limit validation, real-time bet statistics and winner lists.",
 				"Worked across backend, Unreal, hardware, studio and AI-recognition teams, from a 3-person UI team.",
-				"Delivered responsive, multi-orientation layouts across desktop, tablet and mobile.",
-				"Integrated __Rive real-time animations__ behind feature flags and built audio / voice-over systems with regulatory variants.",
-				"Implemented regulatory and compliance features and operator-specific branding for multiple game skins.",
 				"Drove code quality and testing: **led migration** from Enzyme to React Testing Library, set up Jest/SWC, and maintained GitLab CI visual-regression (WDIO) coverage.",
-				"**Automated routine Jira, wiki and GitLab tasks** with skills I wrote myself, using Claude, Codex, DeepSeek and Ollama."
+				"**Automated routine Jira, wiki and GitLab tasks** with skills I wrote myself, using Claude, Codex, DeepSeek and Ollama.",
+				"**Engineered complex interactive betting UX**: drag-and-drop chip placement with distance/scaling math, bet and table-limit validation, real-time bet statistics and winner lists.",
+				"Delivered responsive, multi-orientation layouts across desktop, tablet and mobile."
 			],
 			"keywords": [
 				"TypeScript",
 				"React (hooks)",
+				"WebSocket",
 				"MobX",
 				"Redux",
-				"PostCSS / CSS Modules",
-				"WebSocket",
-				"Rive",
-				"Storybook",
 				"Jest",
 				"React Testing Library",
-				"monorepo",
 				"GitLab CI",
-				"i18n"
+				"monorepo",
+				"Storybook",
+				"PostCSS / CSS Modules",
+				"i18n",
+				"Rive"
 			]
 		},
 		{
@@ -68,21 +66,21 @@
 			"endDate": "2023-02",
 			"summary": "**Built and owned the core technology** for Diesel Puppet, a casual HTML5 instant-games studio, across roughly five years. Designed and maintained a shared __TypeScript/PixiJS/Preact game engine__ (dp-instant) and its __NestJS/Firebase backend__, used to ship the same game codebase to ==7+ web platforms== including Facebook Instant Games, VK, OK.ru, Yandex Games, GameDistribution and YouTube Playables.",
 			"highlights": [
-				"**Headed the web games department and led its projects**, reporting to the owners and handling clients and publishers.",
-				"**Built several titles end to end** on that platform: Chain Cube 3D, a 3D physics puzzle (Babylon.js/cannon.js); Hidden Object: Brain Teaser; a block-fit puzzle game; an asynchronous multiplayer word game; and the core simulation engine for a territory-conquest strategy game built with an __entity-component-system architecture__.",
 				"Built the backend systems behind these games: a Firebase-backed Messenger bot service, and its successor, a __multi-tenant NestJS backend__ serving ==8+ titles== with shared auth, scoring, leaderboards, in-game payments and an asynchronous challenge/matchmaking system.",
-				"Set up and iterated on the studio's __CI/CD release pipeline__, including a migration from Bitbucket Pipelines to GitHub Actions."
+				"Set up and iterated on the studio's __CI/CD release pipeline__, including a migration from Bitbucket Pipelines to GitHub Actions.",
+				"**Headed the web games department and led its projects**, reporting to the owners and handling clients and publishers.",
+				"**Built several titles end to end** on that platform: Chain Cube 3D, a 3D physics puzzle (Babylon.js/cannon.js); Hidden Object: Brain Teaser; a block-fit puzzle game; an asynchronous multiplayer word game; and the core simulation engine for a territory-conquest strategy game built with an __entity-component-system architecture__."
 			],
 			"keywords": [
 				"TypeScript",
-				"PixiJS",
-				"Preact",
-				"Babylon.js",
-				"cannon.js",
-				"monorepo (yarn workspaces)",
 				"NestJS",
 				"Firebase",
-				"GitHub Actions"
+				"GitHub Actions",
+				"monorepo (yarn workspaces)",
+				"Preact",
+				"PixiJS",
+				"Babylon.js",
+				"cannon.js"
 			]
 		},
 		{
@@ -101,14 +99,14 @@
 				"JavaScript",
 				"PixiJS",
 				"WebGL / Canvas",
-				"webpack",
 				"Facebook Instant Games SDK",
+				"Android / iOS wrappers",
+				"A/B testing",
+				"webpack",
 				"PWA",
-				"Ruby",
 				"Google Analytics",
 				"GameAnalytics",
-				"A/B testing",
-				"Android / iOS wrappers"
+				"Ruby"
 			]
 		},
 		{
@@ -120,8 +118,7 @@
 			"summary": "**Music games and apps** for the Facebook Instant platform.",
 			"keywords": ["TypeScript", "Babylon.js", "Preact"],
 			"highlights": [
-				"**Built the core gameplay** for __Color Galaxy__, a 3D io game in the vein of paper.io, and took it to release on Facebook Instant. It was later reworked as Galaxy.io and shipped on Snapchat Games, after I had left.",
-				"Developed a range of 2D games in a team of two developers, plus __two 3D games__ for Facebook Instant, one of them Fireballs and Friends."
+				"**Built the core gameplay** for __Color Galaxy__, a 3D io game in the vein of paper.io, and took it to release on Facebook Instant. It was later reworked as Galaxy.io and shipped on Snapchat Games, after I had left."
 			]
 		},
 		{
@@ -356,7 +353,22 @@
 	"skills": [
 		{
 			"name": "Core",
-			"keywords": ["TypeScript", "JavaScript", "HTML / CSS", "Node.js"]
+			"keywords": ["TypeScript", "Node.js", "JavaScript", "HTML / CSS"]
+		},
+		{
+			"name": "Backend & infrastructure",
+			"keywords": [
+				"NestJS",
+				"Firebase",
+				"Docker",
+				"GitHub Actions",
+				"GitLab CI",
+				"Monorepo",
+				"Go",
+				"Python",
+				"Vite",
+				"webpack"
+			]
 		},
 		{
 			"name": "Frontend",
@@ -364,12 +376,32 @@
 				"React",
 				"MobX",
 				"Redux",
-				"Preact",
-				"PostCSS / CSS Modules",
-				"Storybook",
 				"WebSocket",
+				"Preact",
+				"Storybook",
+				"PostCSS / CSS Modules",
 				"i18n"
 			]
+		},
+		{
+			"name": "Mobile",
+			"keywords": ["Swift", "Objective-C", "CocoaTouch", "Android / iOS wrappers"]
+		},
+		{
+			"name": "AI & agents",
+			"keywords": [
+				"Claude",
+				"Codex",
+				"LLM agents",
+				"Agentic workflows",
+				"DeepSeek",
+				"Ollama",
+				"OpenClaw"
+			]
+		},
+		{
+			"name": "Testing",
+			"keywords": ["Jest", "React Testing Library", "Playwright", "WDIO visual regression"]
 		},
 		{
 			"name": "Games",
@@ -382,41 +414,6 @@
 				"Rive",
 				"Entity-component-system"
 			]
-		},
-		{
-			"name": "AI & agents",
-			"keywords": [
-				"LLM agents",
-				"Agentic workflows",
-				"Claude",
-				"Codex",
-				"DeepSeek",
-				"Ollama",
-				"OpenClaw"
-			]
-		},
-		{
-			"name": "Backend & infrastructure",
-			"keywords": [
-				"Go",
-				"Python",
-				"Docker",
-				"NestJS",
-				"Firebase",
-				"Monorepo",
-				"GitHub Actions",
-				"GitLab CI",
-				"webpack",
-				"Vite"
-			]
-		},
-		{
-			"name": "Testing",
-			"keywords": ["Jest", "React Testing Library", "WDIO visual regression", "Playwright"]
-		},
-		{
-			"name": "Earlier background",
-			"keywords": ["Flash / ActionScript", "Objective-C / Swift", "Ruby"]
 		}
 	],
 	"education": [
@@ -437,7 +434,7 @@
 	],
 	"meta": {
 		"canonical": "https://slavshik.me/cv/",
-		"pdfRole": "Senior Frontend",
+		"pdfRole": "Backend Developer",
 		"version": "v1.0.0",
 		"openToWork": true
 	}
